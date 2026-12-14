@@ -1,0 +1,114 @@
+<html>
+    <body>
+        <head>
+            <style>
+                body{
+                    
+                    text-align: center;
+                    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYRlXidFUtdSGP1pAbDL4J1XkQbFcIYz5s_BtWw4-IhA&s=10);
+
+                }
+                h1{
+                    color:lightsalmon;
+                    margin: auto;
+                    padding: 5px;
+                }
+                h2{
+                    color: aqua;
+                    margin-left: 260px;
+                    margin-top: -46px;                  
+                }
+                h3{
+                    color:palegreen;
+                }
+                input{
+                    color: black;
+                    background-color:white;
+                    padding: 12px 30px;
+                    border-radius: 25px;
+                    font-size: 10px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    transition: 0.3s;
+                }
+                button{
+                    color:black;
+                    background-color:aliceblue;
+                    cursor: pointer;
+                    border-radius: 20px;
+                }
+                button:hover{
+                    background-color: #008f39;
+                    transition: scale(1.1);
+                }
+                select{
+                    background-color: azure;
+                    color: black;
+                     cursor: pointer;
+                     padding: 5px 20px;
+                   border-radius: 15px;
+                   font-size: 12px;
+                   font-weight: bold;
+                   cursor: pointer;  
+                   transition: 0.3s;
+                }  
+                h4{
+                    color:deeppink;
+                    margin-left: 800px;     
+                   margin-top: -120px; 
+                   font-size: 20px; 
+                }
+             </style>transition: 0.3s;  
+            </head>                
+            <h1>
+                     •●◉✿ 𝗪𝗘𝗟𝖢𝙊𝗠𝙀 𝗧𝗢 𝖬𝗬 𝘍𝗜𝗥𝘚𝘛 𝗪𝗔𝖡𝗦ITE ✿◉●•◦
+        </h1>
+     
+               <H1>
+                🔥🥀𝒯𝓱𝓲𝓼ℯ 𝒾𝓈 𝒶 𝓈𝒾𝓂𝓅𝓁ℯ 𝓹𝓪𝓇𝒶ℊ𝓻𝓯🥀🔥
+             </H1>
+        <img src="https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/22afbf6e1dcc4fdf427ff1d58f10e423847b99ac-92527776.jpg?crop=0px,0px,1400px,934px&w=880&ver=fb4e72e2"        width="300">
+        <h3>🦋⁂༄༆𝑀𝑦@𝑐𝑎𝒍𝐜𝒖𝐥𝐚𝑡𝐞𝒓༆༄⁂🦋</h3>
+        <input type="number" id="num1"placeholder="FIRST number">
+        <br><br>
+        <input type="number" id="num2"placeholder="second number">
+        <br><br>
+        <select id="operator">
+            <option value="+">Addition (+)</option>
+                <option value="-">Subtraction (-)</option>
+                    <option value="*">Multiplication (×)</option>
+                            <option value="/">Division (÷)</option>
+    </select>
+
+        <br><br>
+
+                <button onclick="calculate()">CALCULATE</button>
+        <h2 id="result">•𝖗𝔢𝖘𝔲𝔩𝔱࿐:</h2>
+                <script>
+                        function calculate(){
+                          let a=
+                            Number(document.getElementById("num1").value);
+                                let b=
+                                    Number(document.getElementById("num2").value);
+                                 let op=                   
+                                     document.getElementById("operator").value;
+         if (op == "+") {
+         result = a + b;
+         }
+        else if (op == "-") {
+        result = a - b;
+    }
+        else if (op == "*") {
+         result = a * b;
+          }
+        else if (op == "/") {
+         result = b !== 0 ? a / b : "Cannot divide by zero";
+    }
+
+         document.getElementById("result").innerHTML = "Result: " + result;
+}
+            
+        </script>
+        <h4>♕♡⚘𝐌𝑢𝒌𝐞𝑠𝐡𝐩𝑎𝐭𝒆𝑙₮⚘♡♕</h4>
+  </body>                                                          
+ </html>    
